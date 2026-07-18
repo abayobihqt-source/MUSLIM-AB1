@@ -1,0 +1,14 @@
+{
+  "name": "ab1-ask-ai-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Optional standalone Vertex AI proxy for the AB1 PWA Ask AI feature.",
+  "type": "commonjs",
+  "main": "ask-ai-proxy.js",
+  "scripts": {
+    "start": "node ask-ai-proxy.js"
+  },
+  "dependencies": {
+    "google-auth-library": "^9.0.0"
+  }
+}

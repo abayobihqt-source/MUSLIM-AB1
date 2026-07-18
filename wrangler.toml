@@ -1,0 +1,13 @@
+name = "ab1-muslim"
+compatibility_date = "2025-04-01"
+
+[site]
+bucket = "./dist"
+
+[env.production]
+route = { pattern = "your-domain.com/*", zone_id = "" }
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
